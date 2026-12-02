@@ -1,6 +1,61 @@
 {
-  "updated_at": "2026-12-01T16:10+00:00",
+  "updated_at": "2026-12-02T13:55+00:00",
   "items": [
+    {
+      "id": "96eadb1f55dd9d95",
+      "title": "Canarias roza el millón de personas trabajando y alcanza un récord histórico de empleo",
+      "source": "Gobierno de Canarias — Turismo y Empleo",
+      "source_type": "OFICIAL",
+      "source_label": "CANARIAS",
+      "published": "2026-12-02T11:58:35+00:00",
+      "categories": [
+        "Canarias",
+        "Empleo"
+      ],
+      "type": "noticia",
+      "summary": "El archipiélago suma 6.373 afiliados a la Seguridad Social en los últimos doce meses y alcanza los 995.430, la cifra más alta de toda la serie histórica El desempleo de larga duración registra una bajada de 4.770 personas y alcanza su nivel más bajo desde diciembre de 2008 Canarias cerró noviembre con 995.430 personas afiliadas […]",
+      "what_happened": "El archipiélago suma 6.373 afiliados a la Seguridad Social en los últimos doce meses y alcanza los 995.430, la cifra más alta de toda la serie histórica El desempleo de larga duración registra una bajada de 4.770 personas y alcanza su nivel más bajo desde diciembre de 2008 Canarias cerró noviembre con 995.430 personas afiliadas […]",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://www3.gobiernodecanarias.org/noticias/canarias-roza-el-millon-de-personas-trabajando-y-alcanza-un-record-historico-de-empleo"
+    },
+    {
+      "id": "boe-a-2026-25337",
+      "title": "Orden HAC/1297/2026, de 25 de noviembre, por la que se conceden incentivos regionales, previstos en la Ley 50/1985, de 27 de diciembre, para la realización de proyectos de inversión, y se resuelven solicitudes de modificación de expedientes en vigor.",
+      "source": "BOE — Trabajo y empleo",
+      "source_type": "OFICIAL",
+      "source_label": "FUENTE OFICIAL",
+      "published": "2026-12-01T23:00:00+00:00",
+      "categories": [
+        "Derechos laborales"
+      ],
+      "type": "noticia",
+      "summary": "Ministerio de Hacienda - Publicado el 02/12/2026 - Referencia: BOE-A-2026-25337",
+      "what_happened": "Ministerio de Hacienda - Publicado el 02/12/2026 - Referencia: BOE-A-2026-25337",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25337"
+    },
+    {
+      "id": "boe-a-2026-25336",
+      "title": "Orden HAC/1296/2026, de 25 de noviembre, por la que se publica el Acuerdo de la Comisión Delegada del Gobierno para Asuntos Económicos, por el que conceden incentivos regionales, previstos en la Ley 50/1985, de 27 de diciembre, para la realización de proyectos de inversión y se resuelve modificación de condiciones de expediente en vigor.",
+      "source": "BOE — Trabajo y empleo",
+      "source_type": "OFICIAL",
+      "source_label": "FUENTE OFICIAL",
+      "published": "2026-12-01T23:00:00+00:00",
+      "categories": [
+        "Derechos laborales"
+      ],
+      "type": "noticia",
+      "summary": "Ministerio de Hacienda - Publicado el 02/12/2026 - Referencia: BOE-A-2026-25336",
+      "what_happened": "Ministerio de Hacienda - Publicado el 02/12/2026 - Referencia: BOE-A-2026-25336",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25336"
+    },
     {
       "id": "ec3153268d620287",
       "title": "DECRETO 186/2026, de 23 de noviembre, por el que se modifica puntualmente la relación de puestos de trabajo de la Consejería de Universidades, Ciencia e Innovación y Cultura.",
@@ -933,124 +988,6 @@
       "impact": "",
       "ugt_position": "",
       "url": "https://www3.gobiernodecanarias.org/noticias/empleo-destina-16-millones-a-planes-de-formacion-dirigidos-a-personas-trabajadoras-ocupadas",
-      "pin": false
-    },
-    {
-      "id": "880601c6b76e0b19",
-      "title": "Corrección de errores del Reglamento (UE) 2023/1230 del Parlamento Europeo y del Consejo, de 14 de junio de 2023, relativo a las máquinas, y por el que se derogan la Directiva 2006/42/CE del Parlamento Europeo y del Consejo y la Directiva 73/361/CEE del Consejo.",
-      "source": "BOE — Trabajo y empleo",
-      "source_type": "OFICIAL",
-      "source_label": "FUENTE OFICIAL",
-      "published": "2026-11-17T23:00:00+00:00",
-      "categories": [
-        "Derechos laborales"
-      ],
-      "type": "noticia",
-      "summary": "Unión Europea - Publicado el 18/11/2026 - Referencia: DOUE-L-2026-81798",
-      "what_happened": "Unión Europea - Publicado el 18/11/2026 - Referencia: DOUE-L-2026-81798",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://boe.es/buscar/doc.php?id=DOUE-L-2026-81798",
-      "pin": false
-    },
-    {
-      "id": "85fd446916264061",
-      "title": "Extracto de la resolución de 17 de noviembre de 2026 del Servicio Público de Empleo Estatal, por la que se aprueba la convocatoria de trámite anticipado para la concesión de subvenciones públicas para la ejecución de programas de formación de ámbito estatal, dirigidos prioritariamente a las personas ocupadas.",
-      "source": "BOE — Trabajo y empleo",
-      "source_type": "OFICIAL",
-      "source_label": "FUENTE OFICIAL",
-      "published": "2026-11-17T23:00:00+00:00",
-      "categories": [
-        "Derechos laborales"
-      ],
-      "type": "noticia",
-      "summary": "Ministerio de Trabajo y Economía Social - Publicado el 18/11/2026 - Referencia: BOE-B-2026-37947",
-      "what_happened": "Ministerio de Trabajo y Economía Social - Publicado el 18/11/2026 - Referencia: BOE-B-2026-37947",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://boe.es/diario_boe/txt.php?id=BOE-B-2026-37947",
-      "pin": false
-    },
-    {
-      "id": "boe-a-2026-24121",
-      "title": "Real Decreto-ley 39/2026, de 17 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre; el Real Decreto 902/2020, de 13 de octubre, de igualdad retributiva entre mujeres y hombres; la Ley 3/2023, de 28 de febrero, de Empleo; y el Real Decreto 723/2026, de 9 de septiembre, por el que se transpone la Directiva (UE) 2019/1152 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a unas condiciones laborales transparentes y previsibles en la Unión Europea.",
-      "source": "BOE — Trabajo y empleo",
-      "source_type": "OFICIAL",
-      "source_label": "FUENTE OFICIAL",
-      "published": "2026-11-17T23:00:00+00:00",
-      "categories": [
-        "Derechos laborales"
-      ],
-      "type": "noticia",
-      "summary": "Jefatura del Estado - Publicado el 18/11/2026 - Referencia: BOE-A-2026-24121",
-      "what_happened": "Jefatura del Estado - Publicado el 18/11/2026 - Referencia: BOE-A-2026-24121",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24121",
-      "pin": false
-    },
-    {
-      "id": "boe-a-2026-24120",
-      "title": "Real Decreto-ley 38/2026, de 17 de noviembre, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial y medidas fiscales urgentes para evitar la tributación del salario mínimo interprofesional de 2027 en el Impuesto sobre la Renta de las Personas Físicas.",
-      "source": "BOE — Trabajo y empleo",
-      "source_type": "OFICIAL",
-      "source_label": "FUENTE OFICIAL",
-      "published": "2026-11-17T23:00:00+00:00",
-      "categories": [
-        "Derechos laborales",
-        "Salarios"
-      ],
-      "type": "noticia",
-      "summary": "Jefatura del Estado - Publicado el 18/11/2026 - Referencia: BOE-A-2026-24120",
-      "what_happened": "Jefatura del Estado - Publicado el 18/11/2026 - Referencia: BOE-A-2026-24120",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24120",
-      "pin": false
-    },
-    {
-      "id": "b0a668bf952e68dc",
-      "title": "Servicio Canario de Empleo.- Resolución de 5 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria General Universidad de La Laguna y la Confederación Provincial de Empresarios de Santa Cruz de Tenerife (CEOE-Tenerife) para la realización de prácticas no laborales en empresas de personas jóvenes con titulación y sin experiencia profesional, dentro del Proyecto “Cataliza VIII: Plan de fomento de la inserción laboral guiada a través de prácticas no laborales en empresas”, así como la relación de empresas adheridas al mismo con fecha 30 de octubre de 2026.",
-      "source": "BOC — Otras resoluciones",
-      "source_type": "OFICIAL",
-      "source_label": "BOC",
-      "published": "2026-11-17T23:00:00+00:00",
-      "categories": [
-        "Canarias",
-        "Empleo"
-      ],
-      "type": "noticia",
-      "summary": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4016 Servicio Canario de Empleo.- Resolución de 5 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria General Universidad de La Laguna y la Co",
-      "what_happened": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4016 Servicio Canario de Empleo.- Resolución de 5 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria General Universidad de La Laguna y la Confederación Provincial de Empresarios de Santa Cruz de Tenerife (CEOE-Tenerife) para la realización de prácticas no laborales en empresas de personas jóvenes con titulación y sin experiencia profesional, dentro del Proyecto “Cataliza VIII: Plan de fomento de la inserción laboral guiada a través de prácticas no laborales en empresas”, así",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://gobiernodecanarias.org/boc/2026/231/016.html",
-      "pin": false
-    },
-    {
-      "id": "a48090ae9dbebe64",
-      "title": "Servicio Canario de Empleo.- Resolución de 5 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confederación Canaria de Empresarios para la realización de prácticas no laborales en empresas de personas jóvenes con titulación y sin experiencia profesional, dentro del Proyecto “Cataliza VIII: Plan de fomento de la inserción laboral guiada a través de prácticas no laborales en empresas”, así como la relación de empresas adheridas al mismo con fecha 4 de noviembre de 2026.",
-      "source": "BOC — Otras resoluciones",
-      "source_type": "OFICIAL",
-      "source_label": "BOC",
-      "published": "2026-11-17T23:00:00+00:00",
-      "categories": [
-        "Canarias",
-        "Las Palmas",
-        "Empleo"
-      ],
-      "type": "noticia",
-      "summary": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4017 Servicio Canario de Empleo.- Resolución de 5 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confede",
-      "what_happened": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4017 Servicio Canario de Empleo.- Resolución de 5 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confederación Canaria de Empresarios para la realización de prácticas no laborales en empresas de personas jóvenes con titulación y sin experiencia profesional, dentro del Proyecto “Cataliza VIII: Plan de fomento de la inserción laboral guiada a través de prácticas no laborales en empresas”, así como la relación de empresas adheridas al mismo co",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://gobiernodecanarias.org/boc/2026/231/017.html",
       "pin": false
     },
     {
