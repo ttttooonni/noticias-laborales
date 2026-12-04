@@ -1,6 +1,135 @@
 {
-  "updated_at": "2026-12-03T16:37+00:00",
+  "updated_at": "2026-12-04T09:10+00:00",
   "items": [
+    {
+      "id": "boe-a-2026-25539",
+      "title": "Resolución de 25 noviembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el X Convenio colectivo del Grupo Prisa Radio.",
+      "source": "BOE — Convenios colectivos",
+      "source_type": "OFICIAL",
+      "source_label": "FUENTE OFICIAL",
+      "published": "2026-12-03T23:00:00+00:00",
+      "categories": [
+        "Convenios"
+      ],
+      "type": "noticia",
+      "summary": "Ministerio de Trabajo y Economía Social - Publicado el 04/12/2026 - Referencia: BOE-A-2026-25539",
+      "what_happened": "Ministerio de Trabajo y Economía Social - Publicado el 04/12/2026 - Referencia: BOE-A-2026-25539",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25539"
+    },
+    {
+      "id": "boe-a-2026-25538",
+      "title": "Resolución de 25 de noviembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el VI Convenio colectivo de Air Nostrum Líneas Aéreas del Mediterráneo, SAU, (personal de oficinas).",
+      "source": "BOE — Convenios colectivos",
+      "source_type": "OFICIAL",
+      "source_label": "FUENTE OFICIAL",
+      "published": "2026-12-03T23:00:00+00:00",
+      "categories": [
+        "Convenios"
+      ],
+      "type": "noticia",
+      "summary": "Ministerio de Trabajo y Economía Social - Publicado el 04/12/2026 - Referencia: BOE-A-2026-25538",
+      "what_happened": "Ministerio de Trabajo y Economía Social - Publicado el 04/12/2026 - Referencia: BOE-A-2026-25538",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25538"
+    },
+    {
+      "id": "boe-a-2026-25537",
+      "title": "Resolución de 25 de noviembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el II Convenio colectivo de Telefónica Cybersecurity & Cloud Tech, SL.",
+      "source": "BOE — Convenios colectivos",
+      "source_type": "OFICIAL",
+      "source_label": "FUENTE OFICIAL",
+      "published": "2026-12-03T23:00:00+00:00",
+      "categories": [
+        "Convenios"
+      ],
+      "type": "noticia",
+      "summary": "Ministerio de Trabajo y Economía Social - Publicado el 04/12/2026 - Referencia: BOE-A-2026-25537",
+      "what_happened": "Ministerio de Trabajo y Economía Social - Publicado el 04/12/2026 - Referencia: BOE-A-2026-25537",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25537"
+    },
+    {
+      "id": "boe-a-2026-25536",
+      "title": "Resolución de 25 noviembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Convenio colectivo de CTC Externalizacion, SLU.",
+      "source": "BOE — Convenios colectivos",
+      "source_type": "OFICIAL",
+      "source_label": "FUENTE OFICIAL",
+      "published": "2026-12-03T23:00:00+00:00",
+      "categories": [
+        "Convenios"
+      ],
+      "type": "noticia",
+      "summary": "Ministerio de Trabajo y Economía Social - Publicado el 04/12/2026 - Referencia: BOE-A-2026-25536",
+      "what_happened": "Ministerio de Trabajo y Economía Social - Publicado el 04/12/2026 - Referencia: BOE-A-2026-25536",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25536"
+    },
+    {
+      "id": "boe-a-2026-25535",
+      "title": "Resolución de 25 de noviembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo de prórroga, hasta el 31 de diciembre de 2027, y la revisión salarial para el año 2027 del Convenio colectivo de Pirelli Neumáticos, SAU.",
+      "source": "BOE — Convenios colectivos",
+      "source_type": "OFICIAL",
+      "source_label": "FUENTE OFICIAL",
+      "published": "2026-12-03T23:00:00+00:00",
+      "categories": [
+        "Convenios",
+        "Salarios"
+      ],
+      "type": "noticia",
+      "summary": "Ministerio de Trabajo y Economía Social - Publicado el 04/12/2026 - Referencia: BOE-A-2026-25535",
+      "what_happened": "Ministerio de Trabajo y Economía Social - Publicado el 04/12/2026 - Referencia: BOE-A-2026-25535",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25535"
+    },
+    {
+      "id": "d127eadd8b9d3295",
+      "title": "Decisión (PESC) 2026/2687 del Consejo, de 3 de diciembre de 2026, por la que se modifica la Decisión (PESC) 2024/3116 sobre la Escuela Europea de Seguridad y Defensa.",
+      "source": "BOE — Seguridad Social",
+      "source_type": "OFICIAL",
+      "source_label": "FUENTE OFICIAL",
+      "published": "2026-12-03T23:00:00+00:00",
+      "categories": [
+        "Derechos laborales"
+      ],
+      "type": "noticia",
+      "summary": "Unión Europea - Publicado el 04/12/2026 - Referencia: DOUE-L-2026-81895",
+      "what_happened": "Unión Europea - Publicado el 04/12/2026 - Referencia: DOUE-L-2026-81895",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://boe.es/buscar/doc.php?id=DOUE-L-2026-81895"
+    },
+    {
+      "id": "01df9604f2d4d4c3",
+      "title": "Servicio Canario de Empleo.- Resolución de 20 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confederación Canaria de Empresarios para la realización de prácticas no laborales en empresas de personas jóvenes con titulación y sin experiencia profesional, dentro del Proyecto “Cataliza VIII: Plan de fomento de la inserción laboral guiada a través de prácticas no laborales en empresas”, así como la relación de empresas adheridas al mismo con fecha 19 de noviembre de 2026.",
+      "source": "BOC — Otras resoluciones",
+      "source_type": "OFICIAL",
+      "source_label": "BOC",
+      "published": "2026-12-03T23:00:00+00:00",
+      "categories": [
+        "Canarias",
+        "Las Palmas",
+        "Empleo"
+      ],
+      "type": "noticia",
+      "summary": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4246 Servicio Canario de Empleo.- Resolución de 20 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confed",
+      "what_happened": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4246 Servicio Canario de Empleo.- Resolución de 20 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confederación Canaria de Empresarios para la realización de prácticas no laborales en empresas de personas jóvenes con titulación y sin experiencia profesional, dentro del Proyecto “Cataliza VIII: Plan de fomento de la inserción laboral guiada a través de prácticas no laborales en empresas”, así como la relación de empresas adheridas al mismo c",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://gobiernodecanarias.org/boc/2026/244/008.html"
+    },
     {
       "id": "boe-a-2026-25443",
       "title": "Resolución de 20 de noviembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo mediante el que se aprueba la revisión salarial para los años 2026, 2027, 2028 y 2029 del VII Convenio colectivo de Patentes Talgo, SLU.",
@@ -18,7 +147,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25443"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25443",
+      "pin": false
     },
     {
       "id": "80be074d8a411afd",
@@ -36,7 +166,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://boe.es/buscar/doc.php?id=DOUE-L-2026-81886"
+      "url": "https://boe.es/buscar/doc.php?id=DOUE-L-2026-81886",
+      "pin": false
     },
     {
       "id": "boe-a-2026-25445",
@@ -54,7 +185,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25445"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25445",
+      "pin": false
     },
     {
       "id": "boe-a-2026-25444",
@@ -72,7 +204,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25444"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25444",
+      "pin": false
     },
     {
       "id": "boe-a-2026-25356",
@@ -92,7 +225,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25356"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25356",
+      "pin": false
     },
     {
       "id": "320c337260a32cb0",
@@ -112,7 +246,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://gobiernodecanarias.org/boc/2026/243/007.html"
+      "url": "https://gobiernodecanarias.org/boc/2026/243/007.html",
+      "pin": false
     },
     {
       "id": "96eadb1f55dd9d95",
@@ -827,142 +962,6 @@
       "impact": "",
       "ugt_position": "",
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24441",
-      "pin": false
-    },
-    {
-      "id": "bef7eade4a8fbc9e",
-      "title": "La III Feria de Empleo de Canarias apuesta en Tenerife por la formación y las competencias digitales",
-      "source": "Gobierno de Canarias — Turismo y Empleo",
-      "source_type": "OFICIAL",
-      "source_label": "CANARIAS",
-      "published": "2026-11-20T08:49:45+00:00",
-      "categories": [
-        "Canarias",
-        "Jornada",
-        "Empleo"
-      ],
-      "type": "noticia",
-      "summary": "La inteligencia artificial aplicada a la búsqueda de empleo, la acreditación de la experiencia profesional y el desarrollo de habilidades personales centraron una jornada que conecta a la ciudadanía con los recursos de orientación y el tejido empresarial La Consejería de Turismo y Empleo del Gobierno de Canarias, a través del Servicio Canario de Empleo […]",
-      "what_happened": "La inteligencia artificial aplicada a la búsqueda de empleo, la acreditación de la experiencia profesional y el desarrollo de habilidades personales centraron una jornada que conecta a la ciudadanía con los recursos de orientación y el tejido empresarial La Consejería de Turismo y Empleo del Gobierno de Canarias, a través del Servicio Canario de Empleo […]",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://www3.gobiernodecanarias.org/noticias/la-iii-feria-de-empleo-de-canarias-apuesta-en-tenerife-por-la-formacion-y-las-competencias-digitales",
-      "pin": false
-    },
-    {
-      "id": "8f77be09bd37382a",
-      "title": "Extracto de la Resolución de 19 de noviembre de 2026 del Servicio Público de Empleo Estatal, por la que se aprueba la convocatoria para la concesión de subvenciones públicas destinadas a la financiación de planes de formación de ámbito estatal, dirigidos a la capacitación para el desarrollo de las funciones relacionadas con el diálogo social y la negociación colectiva.",
-      "source": "BOE — Trabajo y empleo",
-      "source_type": "OFICIAL",
-      "source_label": "FUENTE OFICIAL",
-      "published": "2026-11-19T23:00:00+00:00",
-      "categories": [
-        "Derechos laborales",
-        "Convenios"
-      ],
-      "type": "noticia",
-      "summary": "Ministerio de Trabajo y Economía Social - Publicado el 20/11/2026 - Referencia: BOE-B-2026-38188",
-      "what_happened": "Ministerio de Trabajo y Economía Social - Publicado el 20/11/2026 - Referencia: BOE-B-2026-38188",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://boe.es/diario_boe/txt.php?id=BOE-B-2026-38188",
-      "pin": false
-    },
-    {
-      "id": "boe-a-2026-24316",
-      "title": "Real Decreto 1025/2026, de 18 de noviembre, por el que se determinan las especialidades de conocimiento, a efectos del establecimiento de los perfiles de los concursos de las plazas de profesorado universitario de las universidades públicas, y los ámbitos de conocimiento, a efectos de la adscripción de los puestos de trabajo del profesorado universitario, y se modifica el Real Decreto 898/1985, de 30 de abril, sobre régimen del profesorado universitario.",
-      "source": "BOE — Trabajo y empleo",
-      "source_type": "OFICIAL",
-      "source_label": "FUENTE OFICIAL",
-      "published": "2026-11-19T23:00:00+00:00",
-      "categories": [
-        "Derechos laborales"
-      ],
-      "type": "noticia",
-      "summary": "Ministerio de Ciencia, Innovación y Universidades - Publicado el 20/11/2026 - Referencia: BOE-A-2026-24316",
-      "what_happened": "Ministerio de Ciencia, Innovación y Universidades - Publicado el 20/11/2026 - Referencia: BOE-A-2026-24316",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24316",
-      "pin": false
-    },
-    {
-      "id": "boe-a-2026-24315",
-      "title": "Real Decreto 1024/2026, de 18 de noviembre, por el que se regula el procedimiento para la acreditación del profesorado permanente laboral por la Agencia Nacional de Evaluación de la Calidad y Acreditación, O.A., y se modifica el Real Decreto 678/2023, de 18 de julio, por el que se regula la acreditación estatal para el acceso a los cuerpos docentes universitarios y el régimen de los concursos de acceso a plazas de dichos cuerpos.",
-      "source": "BOE — Trabajo y empleo",
-      "source_type": "OFICIAL",
-      "source_label": "FUENTE OFICIAL",
-      "published": "2026-11-19T23:00:00+00:00",
-      "categories": [
-        "Derechos laborales"
-      ],
-      "type": "noticia",
-      "summary": "Ministerio de Ciencia, Innovación y Universidades - Publicado el 20/11/2026 - Referencia: BOE-A-2026-24315",
-      "what_happened": "Ministerio de Ciencia, Innovación y Universidades - Publicado el 20/11/2026 - Referencia: BOE-A-2026-24315",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24315",
-      "pin": false
-    },
-    {
-      "id": "boe-a-2026-24301",
-      "title": "Real Decreto 1005/2026, de 18 de noviembre, por el que se regulan los términos y las condiciones de inclusión en el Régimen General de la Seguridad Social de los ministros de culto de la Iglesia Ortodoxa Rumana en España.",
-      "source": "BOE — Seguridad Social",
-      "source_type": "OFICIAL",
-      "source_label": "FUENTE OFICIAL",
-      "published": "2026-11-19T23:00:00+00:00",
-      "categories": [
-        "Derechos laborales"
-      ],
-      "type": "noticia",
-      "summary": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes - Publicado el 20/11/2026 - Referencia: BOE-A-2026-24301",
-      "what_happened": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes - Publicado el 20/11/2026 - Referencia: BOE-A-2026-24301",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24301",
-      "pin": false
-    },
-    {
-      "id": "boe-a-2026-24295",
-      "title": "Resolución de 18 de noviembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 34/2026, de 10 de noviembre, de medidas urgentes para el refuerzo de la seguridad operacional en el transporte ferroviario y la protección social del personal ferroviario.",
-      "source": "BOE — Trabajo y empleo",
-      "source_type": "OFICIAL",
-      "source_label": "FUENTE OFICIAL",
-      "published": "2026-11-19T23:00:00+00:00",
-      "categories": [
-        "Derechos laborales"
-      ],
-      "type": "noticia",
-      "summary": "Cortes Generales - Publicado el 20/11/2026 - Referencia: BOE-A-2026-24295",
-      "what_happened": "Cortes Generales - Publicado el 20/11/2026 - Referencia: BOE-A-2026-24295",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24295",
-      "pin": false
-    },
-    {
-      "id": "boe-a-2026-24292",
-      "title": "Resolución de 18 de noviembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 31/2026, de 20 de octubre, para la mejora de la acción protectora de la Seguridad Social y de otras normas sociales.",
-      "source": "BOE — Seguridad Social",
-      "source_type": "OFICIAL",
-      "source_label": "FUENTE OFICIAL",
-      "published": "2026-11-19T23:00:00+00:00",
-      "categories": [
-        "Derechos laborales"
-      ],
-      "type": "noticia",
-      "summary": "Cortes Generales - Publicado el 20/11/2026 - Referencia: BOE-A-2026-24292",
-      "what_happened": "Cortes Generales - Publicado el 20/11/2026 - Referencia: BOE-A-2026-24292",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24292",
       "pin": false
     },
     {
