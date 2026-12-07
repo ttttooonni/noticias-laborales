@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:21+00:00",
+  "updated_at": "2026-12-07T22:56+00:00",
   "items": [
     {
       "id": "af477590b058cbac",
@@ -18,7 +18,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://gobiernodecanarias.org/boc/2026/245/013.html"
+      "url": "https://gobiernodecanarias.org/boc/2026/245/013.html",
+      "pin": false
     },
     {
       "id": "boe-a-2026-25614",
@@ -856,25 +857,6 @@
       "impact": "",
       "ugt_position": "",
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24612",
-      "pin": false
-    },
-    {
-      "id": "291efb212c462c15",
-      "title": "Turismo de Canarias logra siete premios Best!N Travel, entre ellos a Mejor Anunciante y Excelencia en Marketing",
-      "source": "Gobierno de Canarias — Turismo y Empleo",
-      "source_type": "OFICIAL",
-      "source_label": "CANARIAS",
-      "published": "2026-11-23T15:04:36+00:00",
-      "categories": [
-        "Canarias"
-      ],
-      "type": "noticia",
-      "summary": "Los profesionales de la comunicación turística otorgan un Oro a ‘‘El Susurro del Fuego’, una Plata a‘ El verano en su punto’ y tres Bronces a ‘Islas de Leyenda’, ‘La llamada de la naturaleza’ y ‘Los mandamientos del Turisla’ El Comité Organizador destaca la consistencia del trabajo desarrollado por Turismo de Islas Canarias a lo […]",
-      "what_happened": "Los profesionales de la comunicación turística otorgan un Oro a ‘‘El Susurro del Fuego’, una Plata a‘ El verano en su punto’ y tres Bronces a ‘Islas de Leyenda’, ‘La llamada de la naturaleza’ y ‘Los mandamientos del Turisla’ El Comité Organizador destaca la consistencia del trabajo desarrollado por Turismo de Islas Canarias a lo […]",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://www3.gobiernodecanarias.org/noticias/turismo-de-canarias-logra-siete-premios-bestn-travel-entre-ellos-a-mejor-anunciante-y-excelencia-en-marketing",
       "pin": false
     },
     {
