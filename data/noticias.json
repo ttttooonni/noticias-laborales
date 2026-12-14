@@ -1,6 +1,43 @@
 {
-  "updated_at": "2026-12-13T17:52+00:00",
+  "updated_at": "2026-12-14T07:58+00:00",
   "items": [
+    {
+      "id": "917ff1c9577a4bc8",
+      "title": "Servicio Canario de Empleo.- Resolución de 1 de diciembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria General Universidad de La Laguna y la Confederación Provincial de Empresarios de Santa Cruz de Tenerife (CEOE-Tenerife) para la realización de prácticas no laborales en empresas de personas jóvenes con titulación y sin experiencia profesional, dentro del Proyecto “Cataliza VIII: Plan de fomento de la inserción laboral guiada a través de prácticas no laborales en empresas”, así como la relación de empresas adheridas al mismo con fecha 30 de noviembre de 2026.",
+      "source": "BOC — Otras resoluciones",
+      "source_type": "OFICIAL",
+      "source_label": "BOC",
+      "published": "2026-12-13T23:00:00+00:00",
+      "categories": [
+        "Canarias",
+        "Empleo"
+      ],
+      "type": "noticia",
+      "summary": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4359 Servicio Canario de Empleo.- Resolución de 1 de diciembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria General Universidad de La Laguna y la Co",
+      "what_happened": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4359 Servicio Canario de Empleo.- Resolución de 1 de diciembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria General Universidad de La Laguna y la Confederación Provincial de Empresarios de Santa Cruz de Tenerife (CEOE-Tenerife) para la realización de prácticas no laborales en empresas de personas jóvenes con titulación y sin experiencia profesional, dentro del Proyecto “Cataliza VIII: Plan de fomento de la inserción laboral guiada a través de prácticas no laborales en empresas”, así ",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://gobiernodecanarias.org/boc/2026/249/014.html"
+    },
+    {
+      "id": "boe-a-2026-26114",
+      "title": "Resolución de 3 de diciembre de 2026, de la Tesorería General de la Seguridad Social, por la que se modifica el ámbito territorial de determinadas unidades de recaudación ejecutiva de la Seguridad Social.",
+      "source": "BOE — Seguridad Social",
+      "source_type": "OFICIAL",
+      "source_label": "FUENTE OFICIAL",
+      "published": "2026-12-11T23:00:00+00:00",
+      "categories": [
+        "Derechos laborales"
+      ],
+      "type": "noticia",
+      "summary": "Ministerio de Inclusión, Seguridad Social y Migraciones - Publicado el 12/12/2026 - Referencia: BOE-A-2026-26114",
+      "what_happened": "Ministerio de Inclusión, Seguridad Social y Migraciones - Publicado el 12/12/2026 - Referencia: BOE-A-2026-26114",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26114"
+    },
     {
       "id": "13f74cbe0887ebcb",
       "title": "Secretaría General Técnica.- Resolución de 30 de noviembre de 2026, por la que se ordena la publicación de la Adenda de prórroga y modificación del Convenio de Cooperación entre la Consejería de Educación, Universidades, Cultura y Deportes y el Ayuntamiento de Pájara para la puesta en marcha y desarrollo de enseñanzas de formación profesional de la familia profesional de Hostelería y Turismo.",
@@ -568,25 +605,6 @@
       "impact": "",
       "ugt_position": "",
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25336",
-      "pin": false
-    },
-    {
-      "id": "ec3153268d620287",
-      "title": "DECRETO 186/2026, de 23 de noviembre, por el que se modifica puntualmente la relación de puestos de trabajo de la Consejería de Universidades, Ciencia e Innovación y Cultura.",
-      "source": "BOC — Otras resoluciones",
-      "source_type": "OFICIAL",
-      "source_label": "BOC",
-      "published": "2026-11-29T23:00:00+00:00",
-      "categories": [
-        "Canarias"
-      ],
-      "type": "noticia",
-      "summary": "III. Otras Resoluciones - Consejería de Presidencia, Administraciones Públicas, Justicia y Seguridad 4194 DECRETO 186/2026, de 23 de noviembre, por el que se modifica puntualmente la relación de puestos de trabajo de la Consejería de Universidades, Ciencia e Innovación y Cultura. CVE: BOC-A-2026-240-4194 Firma electrónica: Descargar",
-      "what_happened": "III. Otras Resoluciones - Consejería de Presidencia, Administraciones Públicas, Justicia y Seguridad 4194 DECRETO 186/2026, de 23 de noviembre, por el que se modifica puntualmente la relación de puestos de trabajo de la Consejería de Universidades, Ciencia e Innovación y Cultura. CVE: BOC-A-2026-240-4194 Firma electrónica: Descargar",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://gobiernodecanarias.org/boc/2026/240/013.html",
       "pin": false
     },
     {
