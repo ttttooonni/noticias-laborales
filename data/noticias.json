@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T05:14+00:00",
+  "updated_at": "2026-12-16T01:16+00:00",
   "items": [
     {
       "id": "0b55fda1ec114127",
@@ -15,11 +15,12 @@
       ],
       "type": "noticia",
       "summary": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4396 Servicio Canario de Empleo.- Resolución de 2 de diciembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confede",
-      "what_happened": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4396 Servicio Canario de Empleo.- Resolución de 2 de diciembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confederación Canaria de Empresarios, correspondiente a la entidad Arimotor Gestión, S.L., para la realización de prácticas no laborales en empresas de personas jóvenes con titulación y sin experiencia profesional, dentro del Proyecto “Cataliza VIII: Plan de fomento de la inserción laboral guiada a través de prácticas no laborales en empresas”. ",
+      "what_happened": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4396 Servicio Canario de Empleo.- Resolución de 2 de diciembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confederación Canaria de Empresarios, correspondiente a la entidad Arimotor Gestión, S.L., para la realización de prácticas no laborales en empresas de personas jóvenes con titulación y sin experiencia profesional, dentro del Proyecto “Cataliza VIII: Plan de fomento de la inserción laboral guiada a través de prácticas no laborales en empresas”.",
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://gobiernodecanarias.org/boc/2026/250/027.html"
+      "url": "https://gobiernodecanarias.org/boc/2026/250/027.html",
+      "pin": false
     },
     {
       "id": "da2d9e0aa9d64a59",
@@ -39,7 +40,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://www3.gobiernodecanarias.org/noticias/turismo-y-empleo-impulsa-la-modernizacion-del-sector-turistico-a-traves-de-la-tecnologia-y-la-sostenibilidad"
+      "url": "https://www3.gobiernodecanarias.org/noticias/turismo-y-empleo-impulsa-la-modernizacion-del-sector-turistico-a-traves-de-la-tecnologia-y-la-sostenibilidad",
+      "pin": false
     },
     {
       "id": "917ff1c9577a4bc8",
@@ -612,44 +614,6 @@
       "pin": false
     },
     {
-      "id": "boe-a-2026-25337",
-      "title": "Orden HAC/1297/2026, de 25 de noviembre, por la que se conceden incentivos regionales, previstos en la Ley 50/1985, de 27 de diciembre, para la realización de proyectos de inversión, y se resuelven solicitudes de modificación de expedientes en vigor.",
-      "source": "BOE — Trabajo y empleo",
-      "source_type": "OFICIAL",
-      "source_label": "FUENTE OFICIAL",
-      "published": "2026-12-01T23:00:00+00:00",
-      "categories": [
-        "Derechos laborales"
-      ],
-      "type": "noticia",
-      "summary": "Ministerio de Hacienda - Publicado el 02/12/2026 - Referencia: BOE-A-2026-25337",
-      "what_happened": "Ministerio de Hacienda - Publicado el 02/12/2026 - Referencia: BOE-A-2026-25337",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25337",
-      "pin": false
-    },
-    {
-      "id": "boe-a-2026-25336",
-      "title": "Orden HAC/1296/2026, de 25 de noviembre, por la que se publica el Acuerdo de la Comisión Delegada del Gobierno para Asuntos Económicos, por el que conceden incentivos regionales, previstos en la Ley 50/1985, de 27 de diciembre, para la realización de proyectos de inversión y se resuelve modificación de condiciones de expediente en vigor.",
-      "source": "BOE — Trabajo y empleo",
-      "source_type": "OFICIAL",
-      "source_label": "FUENTE OFICIAL",
-      "published": "2026-12-01T23:00:00+00:00",
-      "categories": [
-        "Derechos laborales"
-      ],
-      "type": "noticia",
-      "summary": "Ministerio de Hacienda - Publicado el 02/12/2026 - Referencia: BOE-A-2026-25336",
-      "what_happened": "Ministerio de Hacienda - Publicado el 02/12/2026 - Referencia: BOE-A-2026-25336",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25336",
-      "pin": false
-    },
-    {
       "id": "ee08d1a96bf6f91d",
       "title": "UGT Canarias firma el primer convenio regional de salvamento y socorrismo con subidas salariales de hasta el 62,76%",
       "source": "UGT Canarias — Noticias",
@@ -763,6 +727,11 @@
   ],
   "health": {
     "sources_checked": 7,
-    "failures": []
+    "failures": [
+      {
+        "source": "UGT Canarias — Noticias",
+        "error": "HTTP Error 415: Unsupported Media Type"
+      }
+    ]
   }
 }
