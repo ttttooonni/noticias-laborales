@@ -1,6 +1,44 @@
 {
-  "updated_at": "2026-12-16T12:29+00:00",
+  "updated_at": "2026-12-16T21:48+00:00",
   "items": [
+    {
+      "id": "3975aca9eeff8045",
+      "title": "Empleo amplía hasta los 46,88 millones el presupuesto de los programas de formación en alternancia",
+      "source": "Gobierno de Canarias — Turismo y Empleo",
+      "source_type": "OFICIAL",
+      "source_label": "CANARIAS",
+      "published": "2026-12-16T16:29:36+00:00",
+      "categories": [
+        "Canarias",
+        "Empleo"
+      ],
+      "type": "noticia",
+      "summary": "El Servicio Canario de Empleo aumenta en 12,28 millones la partida inicial de 2026, permitiendo pasar de 92 a 120 proyectos formativos y llegar a 1.770 personas desempleadas en el conjunto del archipiélago La Consejería de Turismo y Empleo del Gobierno de Canarias, a través del Servicio Canario de Empleo (SCE), ha aprobado una ampliación […]",
+      "what_happened": "El Servicio Canario de Empleo aumenta en 12,28 millones la partida inicial de 2026, permitiendo pasar de 92 a 120 proyectos formativos y llegar a 1.770 personas desempleadas en el conjunto del archipiélago La Consejería de Turismo y Empleo del Gobierno de Canarias, a través del Servicio Canario de Empleo (SCE), ha aprobado una ampliación […]",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://www3.gobiernodecanarias.org/noticias/empleo-amplia-hasta-los-4688-millones-el-presupuesto-de-los-programas-de-formacion-en-alternancia"
+    },
+    {
+      "id": "38dddf9f6198c2d9",
+      "title": "Turismo pone en marcha la primera FP Adaptada +21 de Canarias en Cocina para jóvenes con discapacidad",
+      "source": "Gobierno de Canarias — Turismo y Empleo",
+      "source_type": "OFICIAL",
+      "source_label": "CANARIAS",
+      "published": "2026-12-16T13:03:51+00:00",
+      "categories": [
+        "Canarias",
+        "Hostelería"
+      ],
+      "type": "noticia",
+      "summary": "La empresa pública Hecansa, adscrita a la Consejería de Turismo y Empleo, estrena en Canarias un título de FP para mayores de 21 años con discapacidad intelectual El 95% de los estudiantes que finalizaron su formación en Hecansa el pasado curso recibieron una oferta de contrato laboral de empresas de hostelería y turismo Dieciséis estudiantes […]",
+      "what_happened": "La empresa pública Hecansa, adscrita a la Consejería de Turismo y Empleo, estrena en Canarias un título de FP para mayores de 21 años con discapacidad intelectual El 95% de los estudiantes que finalizaron su formación en Hecansa el pasado curso recibieron una oferta de contrato laboral de empresas de hostelería y turismo Dieciséis estudiantes […]",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://www3.gobiernodecanarias.org/noticias/turismo-pone-en-marcha-la-primera-fp-adaptada-21-de-canarias-en-cocina-para-jovenes-con-discapacidad"
+    },
     {
       "id": "boe-a-2026-26373",
       "title": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
@@ -182,6 +220,26 @@
       "pin": false
     },
     {
+      "id": "4439fb29d397d445",
+      "title": "Secretaría General Técnica.- Resolución de 27 de noviembre de 2026, por la que se ordena la publicación del Convenio de Cooperación entre la Consejería de Educación, Formación Profesional, Actividad Física y Deportes y el Ayuntamiento de Icod de los Vinos para la participación de los ciclos formativos de las familias profesionales de Hostelería y Turismo e Industrias Alimentarias del CIFP en Icod de los Vinos en el Acto Institucional del Descorche.",
+      "source": "BOC — Otras resoluciones",
+      "source_type": "OFICIAL",
+      "source_label": "BOC",
+      "published": "2026-12-09T23:00:00+00:00",
+      "categories": [
+        "Canarias",
+        "Hostelería"
+      ],
+      "type": "noticia",
+      "summary": "III. Otras Resoluciones - Consejería de Educación, Formación Profesional, Actividad Física y Deportes 4320 Secretaría General Técnica.- Resolución de 27 de noviembre de 2026, por la que se ordena la publicación del Convenio de Cooperación entre la Consejería de Educación, Formación Profesional, Actividad Física y Deportes y el Ayuntamiento de Icod de los Vin",
+      "what_happened": "III. Otras Resoluciones - Consejería de Educación, Formación Profesional, Actividad Física y Deportes 4320 Secretaría General Técnica.- Resolución de 27 de noviembre de 2026, por la que se ordena la publicación del Convenio de Cooperación entre la Consejería de Educación, Formación Profesional, Actividad Física y Deportes y el Ayuntamiento de Icod de los Vinos para la participación de los ciclos formativos de las familias profesionales de Hostelería y Turismo e Industrias Alimentarias del CIFP en Icod de los Vinos en el Acto Institucional del Descorche. CVE: BOC-A-2026-247-4320 Firma electrónica: Descargar",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://gobiernodecanarias.org/boc/2026/247/015.html",
+      "pin": false
+    },
+    {
       "id": "boe-a-2026-25972",
       "title": "Resolución de 30 de noviembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Convenio colectivo estatal de clubes náuticos y actividades náutico-deportivas.",
       "source": "BOE — Convenios colectivos",
@@ -239,26 +297,6 @@
       "pin": false
     },
     {
-      "id": "4439fb29d397d445",
-      "title": "Secretaría General Técnica.- Resolución de 27 de noviembre de 2026, por la que se ordena la publicación del Convenio de Cooperación entre la Consejería de Educación, Formación Profesional, Actividad Física y Deportes y el Ayuntamiento de Icod de los Vinos para la participación de los ciclos formativos de las familias profesionales de Hostelería y Turismo e Industrias Alimentarias del CIFP en Icod de los Vinos en el Acto Institucional del Descorche.",
-      "source": "BOC — Otras resoluciones",
-      "source_type": "OFICIAL",
-      "source_label": "BOC",
-      "published": "2026-12-09T23:00:00+00:00",
-      "categories": [
-        "Canarias",
-        "Hostelería"
-      ],
-      "type": "noticia",
-      "summary": "III. Otras Resoluciones - Consejería de Educación, Formación Profesional, Actividad Física y Deportes 4320 Secretaría General Técnica.- Resolución de 27 de noviembre de 2026, por la que se ordena la publicación del Convenio de Cooperación entre la Consejería de Educación, Formación Profesional, Actividad Física y Deportes y el Ayuntamiento de Icod de los Vin",
-      "what_happened": "III. Otras Resoluciones - Consejería de Educación, Formación Profesional, Actividad Física y Deportes 4320 Secretaría General Técnica.- Resolución de 27 de noviembre de 2026, por la que se ordena la publicación del Convenio de Cooperación entre la Consejería de Educación, Formación Profesional, Actividad Física y Deportes y el Ayuntamiento de Icod de los Vinos para la participación de los ciclos formativos de las familias profesionales de Hostelería y Turismo e Industrias Alimentarias del CIFP en Icod de los Vinos en el Acto Institucional del Descorche. CVE: BOC-A-2026-247-4320 Firma electrónica: Descargar",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://gobiernodecanarias.org/boc/2026/247/015.html",
-      "pin": false
-    },
-    {
       "id": "72ad4e86b320863f",
       "title": "Jéssica de León defiende una normativa que defina el modelo turístico para los próximos treinta años",
       "source": "Gobierno de Canarias — Turismo y Empleo",
@@ -275,25 +313,6 @@
       "impact": "",
       "ugt_position": "",
       "url": "https://www3.gobiernodecanarias.org/noticias/jessica-de-leon-defiende-una-normativa-que-defina-el-modelo-turistico-para-los-proximos-treinta-anos",
-      "pin": false
-    },
-    {
-      "id": "boe-a-2026-25728",
-      "title": "Orden CNU/1345/2026, de 27 de noviembre, por la que se aprueban las bases reguladoras para la concesión de ayudas públicas correspondientes a varias de las actuaciones del Plan Estatal de Investigación Científica y Técnica y de Innovación 2024-2027, cuya gestión corresponde a la Agencia Espacial Española.",
-      "source": "BOE — Trabajo y empleo",
-      "source_type": "OFICIAL",
-      "source_label": "FUENTE OFICIAL",
-      "published": "2026-12-06T23:00:00+00:00",
-      "categories": [
-        "Derechos laborales"
-      ],
-      "type": "noticia",
-      "summary": "Ministerio de Ciencia, Innovación y Universidades - Publicado el 07/12/2026 - Referencia: BOE-A-2026-25728",
-      "what_happened": "Ministerio de Ciencia, Innovación y Universidades - Publicado el 07/12/2026 - Referencia: BOE-A-2026-25728",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25728",
       "pin": false
     },
     {
@@ -314,6 +333,25 @@
       "impact": "",
       "ugt_position": "",
       "url": "https://gobiernodecanarias.org/boc/2026/245/013.html",
+      "pin": false
+    },
+    {
+      "id": "boe-a-2026-25728",
+      "title": "Orden CNU/1345/2026, de 27 de noviembre, por la que se aprueban las bases reguladoras para la concesión de ayudas públicas correspondientes a varias de las actuaciones del Plan Estatal de Investigación Científica y Técnica y de Innovación 2024-2027, cuya gestión corresponde a la Agencia Espacial Española.",
+      "source": "BOE — Trabajo y empleo",
+      "source_type": "OFICIAL",
+      "source_label": "FUENTE OFICIAL",
+      "published": "2026-12-06T23:00:00+00:00",
+      "categories": [
+        "Derechos laborales"
+      ],
+      "type": "noticia",
+      "summary": "Ministerio de Ciencia, Innovación y Universidades - Publicado el 07/12/2026 - Referencia: BOE-A-2026-25728",
+      "what_happened": "Ministerio de Ciencia, Innovación y Universidades - Publicado el 07/12/2026 - Referencia: BOE-A-2026-25728",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25728",
       "pin": false
     },
     {
@@ -354,6 +392,27 @@
       "impact": "",
       "ugt_position": "",
       "url": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-llama-al-consenso-para-adaptar-la-normativa-turistica-a-la-sentencia-del-supremo",
+      "pin": false
+    },
+    {
+      "id": "01df9604f2d4d4c3",
+      "title": "Servicio Canario de Empleo.- Resolución de 20 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confederación Canaria de Empresarios para la realización de prácticas no laborales en empresas de personas jóvenes con titulación y sin experiencia profesional, dentro del Proyecto “Cataliza VIII: Plan de fomento de la inserción laboral guiada a través de prácticas no laborales en empresas”, así como la relación de empresas adheridas al mismo con fecha 19 de noviembre de 2026.",
+      "source": "BOC — Otras resoluciones",
+      "source_type": "OFICIAL",
+      "source_label": "BOC",
+      "published": "2026-12-03T23:00:00+00:00",
+      "categories": [
+        "Canarias",
+        "Las Palmas",
+        "Empleo"
+      ],
+      "type": "noticia",
+      "summary": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4246 Servicio Canario de Empleo.- Resolución de 20 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confed",
+      "what_happened": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4246 Servicio Canario de Empleo.- Resolución de 20 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confederación Canaria de Empresarios para la realización de prácticas no laborales en empresas de personas jóvenes con titulación y sin experiencia profesional, dentro del Proyecto “Cataliza VIII: Plan de fomento de la inserción laboral guiada a través de prácticas no laborales en empresas”, así como la relación de empresas adheridas al mismo c",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://gobiernodecanarias.org/boc/2026/244/008.html",
       "pin": false
     },
     {
@@ -472,24 +531,24 @@
       "pin": false
     },
     {
-      "id": "01df9604f2d4d4c3",
-      "title": "Servicio Canario de Empleo.- Resolución de 20 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confederación Canaria de Empresarios para la realización de prácticas no laborales en empresas de personas jóvenes con titulación y sin experiencia profesional, dentro del Proyecto “Cataliza VIII: Plan de fomento de la inserción laboral guiada a través de prácticas no laborales en empresas”, así como la relación de empresas adheridas al mismo con fecha 19 de noviembre de 2026.",
+      "id": "320c337260a32cb0",
+      "title": "Servicio Canario de Empleo.- Resolución de 20 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Adenda de prórroga al Convenio de Cooperación entre el Servicio Canario de Empleo y el Cabildo Insular de Lanzarote para la coordinación y ejecución de programas propios de políticas activas de empleo.",
       "source": "BOC — Otras resoluciones",
       "source_type": "OFICIAL",
       "source_label": "BOC",
-      "published": "2026-12-03T23:00:00+00:00",
+      "published": "2026-12-02T23:00:00+00:00",
       "categories": [
         "Canarias",
         "Las Palmas",
         "Empleo"
       ],
       "type": "noticia",
-      "summary": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4246 Servicio Canario de Empleo.- Resolución de 20 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confed",
-      "what_happened": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4246 Servicio Canario de Empleo.- Resolución de 20 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confederación Canaria de Empresarios para la realización de prácticas no laborales en empresas de personas jóvenes con titulación y sin experiencia profesional, dentro del Proyecto “Cataliza VIII: Plan de fomento de la inserción laboral guiada a través de prácticas no laborales en empresas”, así como la relación de empresas adheridas al mismo c",
+      "summary": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4232 Servicio Canario de Empleo.- Resolución de 20 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Adenda de prórroga al Convenio de Cooperación entre el Servicio Canario de Empleo y el Cabildo Insular de Lanzarote para la coordinación y ejecución de programas pr",
+      "what_happened": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4232 Servicio Canario de Empleo.- Resolución de 20 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Adenda de prórroga al Convenio de Cooperación entre el Servicio Canario de Empleo y el Cabildo Insular de Lanzarote para la coordinación y ejecución de programas propios de políticas activas de empleo. CVE: BOC-A-2026-243-4232 Firma electrónica: Descargar",
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://gobiernodecanarias.org/boc/2026/244/008.html",
+      "url": "https://gobiernodecanarias.org/boc/2026/243/007.html",
       "pin": false
     },
     {
@@ -588,27 +647,6 @@
       "impact": "",
       "ugt_position": "",
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25356",
-      "pin": false
-    },
-    {
-      "id": "320c337260a32cb0",
-      "title": "Servicio Canario de Empleo.- Resolución de 20 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Adenda de prórroga al Convenio de Cooperación entre el Servicio Canario de Empleo y el Cabildo Insular de Lanzarote para la coordinación y ejecución de programas propios de políticas activas de empleo.",
-      "source": "BOC — Otras resoluciones",
-      "source_type": "OFICIAL",
-      "source_label": "BOC",
-      "published": "2026-12-02T23:00:00+00:00",
-      "categories": [
-        "Canarias",
-        "Las Palmas",
-        "Empleo"
-      ],
-      "type": "noticia",
-      "summary": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4232 Servicio Canario de Empleo.- Resolución de 20 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Adenda de prórroga al Convenio de Cooperación entre el Servicio Canario de Empleo y el Cabildo Insular de Lanzarote para la coordinación y ejecución de programas pr",
-      "what_happened": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4232 Servicio Canario de Empleo.- Resolución de 20 de noviembre de 2026, del Secretario General, por la que se ordena la publicación de la Adenda de prórroga al Convenio de Cooperación entre el Servicio Canario de Empleo y el Cabildo Insular de Lanzarote para la coordinación y ejecución de programas propios de políticas activas de empleo. CVE: BOC-A-2026-243-4232 Firma electrónica: Descargar",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://gobiernodecanarias.org/boc/2026/243/007.html",
       "pin": false
     },
     {
@@ -726,6 +764,18 @@
   "health": {
     "sources_checked": 7,
     "failures": [
+      {
+        "source": "BOE — Convenios colectivos",
+        "error": "<urlopen error timed out>"
+      },
+      {
+        "source": "BOE — Trabajo y empleo",
+        "error": "<urlopen error timed out>"
+      },
+      {
+        "source": "BOE — Seguridad Social",
+        "error": "<urlopen error timed out>"
+      },
       {
         "source": "UGT Canarias — Noticias",
         "error": "HTTP Error 415: Unsupported Media Type"
