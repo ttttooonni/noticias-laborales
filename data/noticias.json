@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-17T02:29+00:00",
+  "updated_at": "2026-12-17T09:56+00:00",
   "items": [
+    {
+      "id": "74cad8acf588104c",
+      "title": "Reglamento de Ejecución (UE) 2026/2758 de la Comisión, de 16 de diciembre de 2026, por el que se modifica el Reglamento (UE) nº 965/2012 en lo que respecta al personal de control de operaciones y a las operaciones con tiempo de desviación extendido.",
+      "source": "BOE — Trabajo y empleo",
+      "source_type": "OFICIAL",
+      "source_label": "FUENTE OFICIAL",
+      "published": "2026-12-16T23:00:00+00:00",
+      "categories": [
+        "Derechos laborales"
+      ],
+      "type": "noticia",
+      "summary": "Unión Europea - Publicado el 17/12/2026 - Referencia: DOUE-L-2026-81998",
+      "what_happened": "Unión Europea - Publicado el 17/12/2026 - Referencia: DOUE-L-2026-81998",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://boe.es/buscar/doc.php?id=DOUE-L-2026-81998"
+    },
     {
       "id": "5b1ce55a59634206",
       "title": "Servicio Canario de Empleo.- Resolución de 4 de diciembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confederación Canaria de Empresarios, correspondiente a la empresa Nefertari Rodríguez Delgado, para la realización de prácticas no laborales en empresas de personas jóvenes con titulación y sin experiencia profesional, dentro del Proyecto “Cataliza VIII: Plan de fomento de la inserción laboral guiada a través de prácticas no laborales en empresas”.",
@@ -19,7 +37,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://gobiernodecanarias.org/boc/2026/253/015.html"
+      "url": "https://gobiernodecanarias.org/boc/2026/253/015.html",
+      "pin": false
     },
     {
       "id": "3975aca9eeff8045",
