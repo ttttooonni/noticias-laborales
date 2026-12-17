@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:56+00:00",
+  "updated_at": "2026-12-17T16:38+00:00",
   "items": [
     {
       "id": "74cad8acf588104c",
@@ -17,7 +17,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://boe.es/buscar/doc.php?id=DOUE-L-2026-81998"
+      "url": "https://boe.es/buscar/doc.php?id=DOUE-L-2026-81998",
+      "pin": false
     },
     {
       "id": "5b1ce55a59634206",
