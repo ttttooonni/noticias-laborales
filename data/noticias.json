@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:57+00:00",
+  "updated_at": "2026-12-18T18:57+00:00",
   "items": [
     {
       "id": "boe-a-2026-26561",
@@ -494,27 +494,6 @@
       "pin": false
     },
     {
-      "id": "4a273f401e976698",
-      "title": "El Gobierno de Canarias llama al consenso para adaptar la normativa turística a la sentencia del Supremo",
-      "source": "Gobierno de Canarias — Turismo y Empleo",
-      "source_type": "OFICIAL",
-      "source_label": "CANARIAS",
-      "published": "2026-12-04T17:05:11+00:00",
-      "categories": [
-        "Canarias",
-        "Sentencias",
-        "Las Palmas"
-      ],
-      "type": "sentencia",
-      "summary": "La Consejería de Turismo y Empleo lleva dos años trabajando en la modificación de la Ley 7/1995 para adecuarla a la Directiva Europea de Servicios y considera que el fallo refuerza la necesidad de actualizar la regulación La sentencia del Tribunal Supremo sobre la unidad de explotación en un complejo turístico de Gran Canaria pone […]",
-      "what_happened": "La Consejería de Turismo y Empleo lleva dos años trabajando en la modificación de la Ley 7/1995 para adecuarla a la Directiva Europea de Servicios y considera que el fallo refuerza la necesidad de actualizar la regulación La sentencia del Tribunal Supremo sobre la unidad de explotación en un complejo turístico de Gran Canaria pone […]",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://www3.gobiernodecanarias.org/noticias/el-gobierno-de-canarias-llama-al-consenso-para-adaptar-la-normativa-turistica-a-la-sentencia-del-supremo",
-      "pin": false
-    },
-    {
       "id": "ee08d1a96bf6f91d",
       "title": "UGT Canarias firma el primer convenio regional de salvamento y socorrismo con subidas salariales de hasta el 62,76%",
       "source": "UGT Canarias — Noticias",
@@ -628,11 +607,6 @@
   ],
   "health": {
     "sources_checked": 7,
-    "failures": [
-      {
-        "source": "UGT Canarias — Noticias",
-        "error": "HTTP Error 415: Unsupported Media Type"
-      }
-    ]
+    "failures": []
   }
 }
