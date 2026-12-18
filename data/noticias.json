@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-18T00:43+00:00",
+  "updated_at": "2026-12-18T06:39+00:00",
   "items": [
+    {
+      "id": "boe-a-2026-26561",
+      "title": "Resolución de 9 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el II Convenio colectivo de Partnerwork Solution, SLU.",
+      "source": "BOE — Convenios colectivos",
+      "source_type": "OFICIAL",
+      "source_label": "FUENTE OFICIAL",
+      "published": "2026-12-17T23:00:00+00:00",
+      "categories": [
+        "Convenios"
+      ],
+      "type": "noticia",
+      "summary": "Ministerio de Trabajo y Economía Social - Publicado el 18/12/2026 - Referencia: BOE-A-2026-26561",
+      "what_happened": "Ministerio de Trabajo y Economía Social - Publicado el 18/12/2026 - Referencia: BOE-A-2026-26561",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26561"
+    },
+    {
+      "id": "boe-a-2026-26560",
+      "title": "Resolución de 2 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Convenio colectivo de Verallia Spain, SA, Fábricas.",
+      "source": "BOE — Convenios colectivos",
+      "source_type": "OFICIAL",
+      "source_label": "FUENTE OFICIAL",
+      "published": "2026-12-17T23:00:00+00:00",
+      "categories": [
+        "Convenios"
+      ],
+      "type": "noticia",
+      "summary": "Ministerio de Trabajo y Economía Social - Publicado el 18/12/2026 - Referencia: BOE-A-2026-26560",
+      "what_happened": "Ministerio de Trabajo y Economía Social - Publicado el 18/12/2026 - Referencia: BOE-A-2026-26560",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26560"
+    },
     {
       "id": "42da995babfc4002",
       "title": "DECRETO 195/2026, de 14 de diciembre, por el que se modifica puntualmente la relación de puestos de trabajo de la Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias.",
@@ -17,7 +53,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://gobiernodecanarias.org/boc/2026/254/008.html"
+      "url": "https://gobiernodecanarias.org/boc/2026/254/008.html",
+      "pin": false
     },
     {
       "id": "da85879b8133d9bf",
@@ -36,7 +73,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://gobiernodecanarias.org/boc/2026/254/013.html"
+      "url": "https://gobiernodecanarias.org/boc/2026/254/013.html",
+      "pin": false
     },
     {
       "id": "74cad8acf588104c",
