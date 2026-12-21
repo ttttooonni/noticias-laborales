@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-20T22:28+00:00",
+  "updated_at": "2026-12-21T02:12+00:00",
   "items": [
+    {
+      "id": "c3383f708239011c",
+      "title": "DECRETO 194/2026, de 14 de diciembre, por el que se modifica puntualmente la relación de puestos de trabajo de la Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria.",
+      "source": "BOC — Otras resoluciones",
+      "source_type": "OFICIAL",
+      "source_label": "BOC",
+      "published": "2026-12-20T23:00:00+00:00",
+      "categories": [
+        "Canarias"
+      ],
+      "type": "noticia",
+      "summary": "III. Otras Resoluciones - Consejería de Presidencia, Administraciones Públicas, Justicia y Seguridad 4480 DECRETO 194/2026, de 14 de diciembre, por el que se modifica puntualmente la relación de puestos de trabajo de la Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria. CVE: BOC-A-2026-255-4480 Firma electrónica: Descargar",
+      "what_happened": "III. Otras Resoluciones - Consejería de Presidencia, Administraciones Públicas, Justicia y Seguridad 4480 DECRETO 194/2026, de 14 de diciembre, por el que se modifica puntualmente la relación de puestos de trabajo de la Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria. CVE: BOC-A-2026-255-4480 Firma electrónica: Descargar",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://gobiernodecanarias.org/boc/2026/255/014.html"
+    },
     {
       "id": "boe-a-2026-26646",
       "title": "Resolución de 9 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Convenio colectivo de Zurich Insurance Europe AG, Sucursal en España; Zurich Vida, Compañía de Seguros y Reaseguros, SA, Sociedad Unipersonal; Zurich Services AIE; y Serviaide, SAU.",
@@ -471,45 +489,6 @@
       "impact": "",
       "ugt_position": "",
       "url": "https://www3.gobiernodecanarias.org/noticias/jessica-de-leon-defiende-una-normativa-que-defina-el-modelo-turistico-para-los-proximos-treinta-anos",
-      "pin": false
-    },
-    {
-      "id": "boe-a-2026-25728",
-      "title": "Orden CNU/1345/2026, de 27 de noviembre, por la que se aprueban las bases reguladoras para la concesión de ayudas públicas correspondientes a varias de las actuaciones del Plan Estatal de Investigación Científica y Técnica y de Innovación 2024-2027, cuya gestión corresponde a la Agencia Espacial Española.",
-      "source": "BOE — Trabajo y empleo",
-      "source_type": "OFICIAL",
-      "source_label": "FUENTE OFICIAL",
-      "published": "2026-12-06T23:00:00+00:00",
-      "categories": [
-        "Derechos laborales"
-      ],
-      "type": "noticia",
-      "summary": "Ministerio de Ciencia, Innovación y Universidades - Publicado el 07/12/2026 - Referencia: BOE-A-2026-25728",
-      "what_happened": "Ministerio de Ciencia, Innovación y Universidades - Publicado el 07/12/2026 - Referencia: BOE-A-2026-25728",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25728",
-      "pin": false
-    },
-    {
-      "id": "af477590b058cbac",
-      "title": "Instituto Canario de Igualdad.- Resolución de 24 de noviembre de 2026, de la Directora, por la que se ordena la publicación del Convenio de Cooperación suscrito entre el Instituto Canario de Igualdad y la Escuela de Servicios Sanitarios y Sociales de Canarias en materia de formación y sensibilización dirigida a personas profesionales de los servicios que integran el Sistema Canario de Prevención e Intervención Social contra la Violencia de Género y de los Centros de Crisis 24 horas de atención a víctimas de violencia sexual, así como a los demás agentes profesionales y sociales que intervienen en el ámbito de la violencia contra las mujeres en la Comunidad Autónoma de Canarias.",
-      "source": "BOC — Otras resoluciones",
-      "source_type": "OFICIAL",
-      "source_label": "BOC",
-      "published": "2026-12-06T23:00:00+00:00",
-      "categories": [
-        "Canarias",
-        "Derechos laborales"
-      ],
-      "type": "noticia",
-      "summary": "III. Otras Resoluciones - Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias 4265 Instituto Canario de Igualdad.- Resolución de 24 de noviembre de 2026, de la Directora, por la que se ordena la publicación del Convenio de Cooperación suscrito entre el Instituto Canario de Igualdad y la Escuela de Servicios Sanitarios y Sociales de Canari",
-      "what_happened": "III. Otras Resoluciones - Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias 4265 Instituto Canario de Igualdad.- Resolución de 24 de noviembre de 2026, de la Directora, por la que se ordena la publicación del Convenio de Cooperación suscrito entre el Instituto Canario de Igualdad y la Escuela de Servicios Sanitarios y Sociales de Canarias en materia de formación y sensibilización dirigida a personas profesionales de los servicios que integran el Sistema Canario de Prevención e Intervención Social contra la Violencia de Género y de los Centros de Crisis 24 horas de atención a víctimas de violencia sexual, así como a los demás agentes profesionales y sociales que intervie",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://gobiernodecanarias.org/boc/2026/245/013.html",
       "pin": false
     },
     {
