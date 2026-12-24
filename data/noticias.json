@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T03:20+00:00",
+  "updated_at": "2026-12-24T10:42+00:00",
   "items": [
     {
       "id": "4a3c6c06aecea59e",
@@ -17,7 +17,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://gobiernodecanarias.org/boc/2026/258/015.html"
+      "url": "https://gobiernodecanarias.org/boc/2026/258/015.html",
+      "pin": false
     },
     {
       "id": "42563339ade17629",
@@ -35,7 +36,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://gobiernodecanarias.org/boc/2026/258/016.html"
+      "url": "https://gobiernodecanarias.org/boc/2026/258/016.html",
+      "pin": false
     },
     {
       "id": "c3383f708239011c",
