@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:40+00:00",
+  "updated_at": "2026-12-25T17:48+00:00",
   "items": [
     {
       "id": "boe-a-2026-27227",
@@ -17,7 +17,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27227"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27227",
+      "pin": false
     },
     {
       "id": "boe-a-2026-27226",
@@ -35,7 +36,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27226"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27226",
+      "pin": false
     },
     {
       "id": "boe-a-2026-27225",
@@ -53,7 +55,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27225"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27225",
+      "pin": false
     },
     {
       "id": "boe-a-2026-27224",
@@ -72,7 +75,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27224"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27224",
+      "pin": false
     },
     {
       "id": "boe-a-2026-27223",
@@ -90,7 +94,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27223"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27223",
+      "pin": false
     },
     {
       "id": "4a3c6c06aecea59e",
