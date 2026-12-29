@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:53+00:00",
+  "updated_at": "2026-12-29T01:57+00:00",
   "items": [
     {
       "id": "boe-a-2026-27227",
@@ -113,7 +113,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27040"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27040",
+      "pin": false
     },
     {
       "id": "boe-a-2026-27039",
@@ -132,7 +133,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27039"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27039",
+      "pin": false
     },
     {
       "id": "4a3c6c06aecea59e",
@@ -403,27 +405,6 @@
       "impact": "",
       "ugt_position": "",
       "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373",
-      "pin": false
-    },
-    {
-      "id": "0b55fda1ec114127",
-      "title": "Servicio Canario de Empleo.- Resolución de 2 de diciembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confederación Canaria de Empresarios, correspondiente a la entidad Arimotor Gestión, S.L., para la realización de prácticas no laborales en empresas de personas jóvenes con titulación y sin experiencia profesional, dentro del Proyecto “Cataliza VIII: Plan de fomento de la inserción laboral guiada a través de prácticas no laborales en empresas”.",
-      "source": "BOC — Otras resoluciones",
-      "source_type": "OFICIAL",
-      "source_label": "BOC",
-      "published": "2026-12-14T23:00:00+00:00",
-      "categories": [
-        "Canarias",
-        "Las Palmas",
-        "Empleo"
-      ],
-      "type": "noticia",
-      "summary": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4396 Servicio Canario de Empleo.- Resolución de 2 de diciembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confede",
-      "what_happened": "III. Otras Resoluciones - Consejería de Turismo y Empleo 4396 Servicio Canario de Empleo.- Resolución de 2 de diciembre de 2026, del Secretario General, por la que se ordena la publicación de la Declaración de Adhesión al Convenio Marco de Colaboración suscrito entre el Servicio Canario de Empleo, la Fundación Canaria Universitaria de Las Palmas y la Confederación Canaria de Empresarios, correspondiente a la entidad Arimotor Gestión, S.L., para la realización de prácticas no laborales en empresas de personas jóvenes con titulación y sin experiencia profesional, dentro del Proyecto “Cataliza VIII: Plan de fomento de la inserción laboral guiada a través de prácticas no laborales en empresas”.",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://gobiernodecanarias.org/boc/2026/250/027.html",
       "pin": false
     },
     {
