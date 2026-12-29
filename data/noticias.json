@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:07+00:00",
+  "updated_at": "2026-12-29T23:42+00:00",
   "items": [
     {
       "id": "e1cb4d8065a5e049",
@@ -18,7 +18,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://www3.gobiernodecanarias.org/noticias/empleo-destina-62-millones-de-euros-para-acciones-formativas-a-desempleados"
+      "url": "https://www3.gobiernodecanarias.org/noticias/empleo-destina-62-millones-de-euros-para-acciones-formativas-a-desempleados",
+      "pin": false
     },
     {
       "id": "boe-a-2026-27227",
@@ -408,25 +409,6 @@
       "pin": false
     },
     {
-      "id": "boe-a-2026-26373",
-      "title": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
-      "source": "BOE — Seguridad Social",
-      "source_type": "OFICIAL",
-      "source_label": "FUENTE OFICIAL",
-      "published": "2026-12-15T23:00:00+00:00",
-      "categories": [
-        "Derechos laborales"
-      ],
-      "type": "noticia",
-      "summary": "Jefatura del Estado - Publicado el 16/12/2026 - Referencia: BOE-A-2026-26373",
-      "what_happened": "Jefatura del Estado - Publicado el 16/12/2026 - Referencia: BOE-A-2026-26373",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26373",
-      "pin": false
-    },
-    {
       "id": "ee08d1a96bf6f91d",
       "title": "UGT Canarias firma el primer convenio regional de salvamento y socorrismo con subidas salariales de hasta el 62,76%",
       "source": "UGT Canarias — Noticias",
@@ -540,23 +522,6 @@
   ],
   "health": {
     "sources_checked": 7,
-    "failures": [
-      {
-        "source": "BOE — Convenios colectivos",
-        "error": "<urlopen error timed out>"
-      },
-      {
-        "source": "BOE — Trabajo y empleo",
-        "error": "<urlopen error timed out>"
-      },
-      {
-        "source": "BOE — Seguridad Social",
-        "error": "<urlopen error timed out>"
-      },
-      {
-        "source": "UGT Canarias — Noticias",
-        "error": "HTTP Error 415: Unsupported Media Type"
-      }
-    ]
+    "failures": []
   }
 }
