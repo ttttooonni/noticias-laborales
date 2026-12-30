@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-30T06:37+00:00",
+  "updated_at": "2026-12-30T15:14+00:00",
   "items": [
+    {
+      "id": "72a0b1a743dfd471",
+      "title": "Turismo incrementa en más de tres millones de euros el presupuesto anual a Hecansa desde 2025",
+      "source": "Gobierno de Canarias — Turismo y Empleo",
+      "source_type": "OFICIAL",
+      "source_label": "CANARIAS",
+      "published": "2026-12-30T10:45:08+00:00",
+      "categories": [
+        "Canarias",
+        "Hostelería"
+      ],
+      "type": "noticia",
+      "summary": "El Consejo de Administración de la empresa pública, adscrita a la Consejería de Turismo y Empleo, aprueba las cuentas para el próximo año La Consejería de Turismo y Empleo del Gobierno de Canarias ha incrementado en 3.150.000 euros la aportación anual a los presupuestos de Hoteles Escuela de Canarias (Hecansa) desde 2025. Así se puso […]",
+      "what_happened": "El Consejo de Administración de la empresa pública, adscrita a la Consejería de Turismo y Empleo, aprueba las cuentas para el próximo año La Consejería de Turismo y Empleo del Gobierno de Canarias ha incrementado en 3.150.000 euros la aportación anual a los presupuestos de Hoteles Escuela de Canarias (Hecansa) desde 2025. Así se puso […]",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://www3.gobiernodecanarias.org/noticias/turismo-incrementa-en-mas-de-tres-millones-de-euros-el-presupuesto-anual-a-hecansa-desde-2025"
+    },
     {
       "id": "boe-a-2026-27586",
       "title": "Resolución de 9 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo de la Comisión Paritaria en materia de retribuciones en la Comunidad Autónoma de las Islas Baleares, la Comunidad Autónoma del Principado de Asturias y la Comunidad de Madrid, del VII Convenio colectivo de empresas de enseñanza privada sostenidas total o parcialmente con fondos públicos.",
@@ -17,7 +36,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27586"
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27586",
+      "pin": false
     },
     {
       "id": "e1cb4d8065a5e049",
@@ -404,26 +424,6 @@
       "impact": "",
       "ugt_position": "",
       "url": "https://www3.gobiernodecanarias.org/noticias/empleo-amplia-hasta-los-4688-millones-el-presupuesto-de-los-programas-de-formacion-en-alternancia",
-      "pin": false
-    },
-    {
-      "id": "38dddf9f6198c2d9",
-      "title": "Turismo pone en marcha la primera FP Adaptada +21 de Canarias en Cocina para jóvenes con discapacidad",
-      "source": "Gobierno de Canarias — Turismo y Empleo",
-      "source_type": "OFICIAL",
-      "source_label": "CANARIAS",
-      "published": "2026-12-16T13:03:51+00:00",
-      "categories": [
-        "Canarias",
-        "Hostelería"
-      ],
-      "type": "noticia",
-      "summary": "La empresa pública Hecansa, adscrita a la Consejería de Turismo y Empleo, estrena en Canarias un título de FP para mayores de 21 años con discapacidad intelectual El 95% de los estudiantes que finalizaron su formación en Hecansa el pasado curso recibieron una oferta de contrato laboral de empresas de hostelería y turismo Dieciséis estudiantes […]",
-      "what_happened": "La empresa pública Hecansa, adscrita a la Consejería de Turismo y Empleo, estrena en Canarias un título de FP para mayores de 21 años con discapacidad intelectual El 95% de los estudiantes que finalizaron su formación en Hecansa el pasado curso recibieron una oferta de contrato laboral de empresas de hostelería y turismo Dieciséis estudiantes […]",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://www3.gobiernodecanarias.org/noticias/turismo-pone-en-marcha-la-primera-fp-adaptada-21-de-canarias-en-cocina-para-jovenes-con-discapacidad",
       "pin": false
     },
     {
