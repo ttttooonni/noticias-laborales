@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:14+00:00",
+  "updated_at": "2026-12-30T21:26+00:00",
   "items": [
     {
       "id": "72a0b1a743dfd471",
@@ -18,7 +18,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://www3.gobiernodecanarias.org/noticias/turismo-incrementa-en-mas-de-tres-millones-de-euros-el-presupuesto-anual-a-hecansa-desde-2025"
+      "url": "https://www3.gobiernodecanarias.org/noticias/turismo-incrementa-en-mas-de-tres-millones-de-euros-el-presupuesto-anual-a-hecansa-desde-2025",
+      "pin": false
     },
     {
       "id": "boe-a-2026-27586",
@@ -404,26 +405,6 @@
       "impact": "",
       "ugt_position": "",
       "url": "https://gobiernodecanarias.org/boc/2026/253/015.html",
-      "pin": false
-    },
-    {
-      "id": "3975aca9eeff8045",
-      "title": "Empleo amplía hasta los 46,88 millones el presupuesto de los programas de formación en alternancia",
-      "source": "Gobierno de Canarias — Turismo y Empleo",
-      "source_type": "OFICIAL",
-      "source_label": "CANARIAS",
-      "published": "2026-12-16T16:29:36+00:00",
-      "categories": [
-        "Canarias",
-        "Empleo"
-      ],
-      "type": "noticia",
-      "summary": "El Servicio Canario de Empleo aumenta en 12,28 millones la partida inicial de 2026, permitiendo pasar de 92 a 120 proyectos formativos y llegar a 1.770 personas desempleadas en el conjunto del archipiélago La Consejería de Turismo y Empleo del Gobierno de Canarias, a través del Servicio Canario de Empleo (SCE), ha aprobado una ampliación […]",
-      "what_happened": "El Servicio Canario de Empleo aumenta en 12,28 millones la partida inicial de 2026, permitiendo pasar de 92 a 120 proyectos formativos y llegar a 1.770 personas desempleadas en el conjunto del archipiélago La Consejería de Turismo y Empleo del Gobierno de Canarias, a través del Servicio Canario de Empleo (SCE), ha aprobado una ampliación […]",
-      "who_affected": "",
-      "impact": "",
-      "ugt_position": "",
-      "url": "https://www3.gobiernodecanarias.org/noticias/empleo-amplia-hasta-los-4688-millones-el-presupuesto-de-los-programas-de-formacion-en-alternancia",
       "pin": false
     },
     {
