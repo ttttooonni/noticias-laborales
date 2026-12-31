@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:06+00:00",
+  "updated_at": "2026-12-31T18:50+00:00",
   "items": [
     {
       "id": "9fb342b686970e1b",
@@ -18,7 +18,8 @@
       "who_affected": "",
       "impact": "",
       "ugt_position": "",
-      "url": "https://www3.gobiernodecanarias.org/noticias/el-servicio-canario-de-empleo-logra-el-sello-de-calidad-a-la-transparencia-digital-en-canarias"
+      "url": "https://www3.gobiernodecanarias.org/noticias/el-servicio-canario-de-empleo-logra-el-sello-de-calidad-a-la-transparencia-digital-en-canarias",
+      "pin": false
     },
     {
       "id": "72a0b1a743dfd471",
@@ -500,23 +501,6 @@
   ],
   "health": {
     "sources_checked": 7,
-    "failures": [
-      {
-        "source": "BOE — Convenios colectivos",
-        "error": "<urlopen error timed out>"
-      },
-      {
-        "source": "BOE — Trabajo y empleo",
-        "error": "<urlopen error timed out>"
-      },
-      {
-        "source": "BOE — Seguridad Social",
-        "error": "<urlopen error timed out>"
-      },
-      {
-        "source": "UGT Canarias — Noticias",
-        "error": "HTTP Error 415: Unsupported Media Type"
-      }
-    ]
+    "failures": []
   }
 }
