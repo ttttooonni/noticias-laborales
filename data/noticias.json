@@ -1,6 +1,25 @@
 {
-  "updated_at": "2026-12-31T02:46+00:00",
+  "updated_at": "2026-12-31T11:06+00:00",
   "items": [
+    {
+      "id": "9fb342b686970e1b",
+      "title": "El Servicio Canario de Empleo logra el Sello de Calidad a la Transparencia Digital en Canarias",
+      "source": "Gobierno de Canarias — Turismo y Empleo",
+      "source_type": "OFICIAL",
+      "source_label": "CANARIAS",
+      "published": "2026-12-31T10:23:21+00:00",
+      "categories": [
+        "Canarias",
+        "Empleo"
+      ],
+      "type": "noticia",
+      "summary": "El organismo autónomo, dependiente de la Consejería de Turismo y Empleo, obtiene una puntuación de sobresaliente con un 9,09 en la evaluación de transparencia de 2025 realizada por el Comisionado de Transparencia y Acceso a la Información Pública El Servicio Canario de Empleo (SCE), adscrito a la Consejería de Turismo y Empleo del Gobierno de […]",
+      "what_happened": "El organismo autónomo, dependiente de la Consejería de Turismo y Empleo, obtiene una puntuación de sobresaliente con un 9,09 en la evaluación de transparencia de 2025 realizada por el Comisionado de Transparencia y Acceso a la Información Pública El Servicio Canario de Empleo (SCE), adscrito a la Consejería de Turismo y Empleo del Gobierno de […]",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://www3.gobiernodecanarias.org/noticias/el-servicio-canario-de-empleo-logra-el-sello-de-calidad-a-la-transparencia-digital-en-canarias"
+    },
     {
       "id": "72a0b1a743dfd471",
       "title": "Turismo incrementa en más de tres millones de euros el presupuesto anual a Hecansa desde 2025",
@@ -481,6 +500,23 @@
   ],
   "health": {
     "sources_checked": 7,
-    "failures": []
+    "failures": [
+      {
+        "source": "BOE — Convenios colectivos",
+        "error": "<urlopen error timed out>"
+      },
+      {
+        "source": "BOE — Trabajo y empleo",
+        "error": "<urlopen error timed out>"
+      },
+      {
+        "source": "BOE — Seguridad Social",
+        "error": "<urlopen error timed out>"
+      },
+      {
+        "source": "UGT Canarias — Noticias",
+        "error": "HTTP Error 415: Unsupported Media Type"
+      }
+    ]
   }
 }
