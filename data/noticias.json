@@ -1,6 +1,43 @@
 {
-  "updated_at": "2027-01-02T06:31+00:00",
+  "updated_at": "2027-01-02T14:34+00:00",
   "items": [
+    {
+      "id": "boe-a-2027-150",
+      "title": "Resolución de 18 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acta de la Comisión paritaria, en la que se recoge el acuerdo de actualización salarial y las tablas para el año 2027, del Convenio colectivo estatal de empresas de seguridad 2026-2030.",
+      "source": "BOE — Convenios colectivos",
+      "source_type": "OFICIAL",
+      "source_label": "FUENTE OFICIAL",
+      "published": "2027-01-01T23:00:00+00:00",
+      "categories": [
+        "Convenios",
+        "Salarios"
+      ],
+      "type": "noticia",
+      "summary": "Ministerio de Trabajo y Economía Social - Publicado el 02/01/2027 - Referencia: BOE-A-2027-150",
+      "what_happened": "Ministerio de Trabajo y Economía Social - Publicado el 02/01/2027 - Referencia: BOE-A-2027-150",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-150"
+    },
+    {
+      "id": "boe-a-2027-149",
+      "title": "Resolución de 18 de diciembre de 2026, de la Dirección General de Trabajo, por la que se registra y publica el VIII Convenio colectivo de Diario ABC, SLU, para los años 2026, 2027, 2028 y 2029.",
+      "source": "BOE — Convenios colectivos",
+      "source_type": "OFICIAL",
+      "source_label": "FUENTE OFICIAL",
+      "published": "2027-01-01T23:00:00+00:00",
+      "categories": [
+        "Convenios"
+      ],
+      "type": "noticia",
+      "summary": "Ministerio de Trabajo y Economía Social - Publicado el 02/01/2027 - Referencia: BOE-A-2027-149",
+      "what_happened": "Ministerio de Trabajo y Economía Social - Publicado el 02/01/2027 - Referencia: BOE-A-2027-149",
+      "who_affected": "",
+      "impact": "",
+      "ugt_position": "",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-149"
+    },
     {
       "id": "9fb342b686970e1b",
       "title": "El Servicio Canario de Empleo logra el Sello de Calidad a la Transparencia Digital en Canarias",
